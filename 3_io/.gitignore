@@ -1,0 +1,11 @@
+# Генерируемые программами файлы (образцы и результаты работы)
+input.txt
+output.txt
+encrypted.txt
+shopping_list.txt
+test_list.tmp
+test_empty.tmp
+
+# Артефакты сборки D
+*.exe
+*.obj
