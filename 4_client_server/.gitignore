@@ -1,0 +1,6 @@
+*.beam
+*.class
+*.exe
+task_4_nim/main
+task_4_nim/test_main
+uploads/
